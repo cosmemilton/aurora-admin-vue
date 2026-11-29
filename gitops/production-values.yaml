@@ -1,3 +1,3 @@
 image:
   repository: ghcr.io/cosmemilton/aurora-admin-vue
-  digest: ""
+  digest: "sha256:1b93f4e9133f4713d157335fcfdcf1270f252c39bcabd7783219f3ad681e6c39"
